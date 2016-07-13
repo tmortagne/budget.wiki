@@ -6,4 +6,4 @@ Simple XWiki application to manager a budget.
 * Account transactions lists
 * Categories
 * Filters
-* Transaction importers
+* [Transaction importers]
